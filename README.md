@@ -1,5 +1,7 @@
 # Othello
 
+A Java implementation of Othello (also known as Reversi), playable as human vs. AI, AI vs. AI, or two players locally. The AI opponent uses Monte Carlo Tree Search (MCTS).
+
 ## Requirements
 * Java 21 
 * Maven
